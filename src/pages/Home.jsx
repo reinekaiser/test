@@ -5,21 +5,37 @@ import { Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
 const Home = () => {
     // Dữ liệu giả lập
     const personalInfo = {
-        name: "Nguyễn Văn Dev",
-        title: "Lập trình viên ReactJS & Frontend Developer",
-        description: "Portfolio của Nguyễn Văn Dev - Chuyên xây dựng giao diện web hiện đại, tối ưu SEO với React 19 và TailwindCSS.",
+        // 1. Tên thật (Nếu tên bạn không phải Ngô Quyền, hãy sửa lại nhé)
+        name: "Nguyen Van Dev",
+
+        // 2. Title: Chứa trọn bộ kỹ năng Fullstack để bắt được nhiều từ khóa nhất
+        title: "Lập trình viên Fullstack (ReactJS & Java Spring Boot) | NLP Researcher",
+
+        // 3. Description: Đoạn này cực quan trọng. Google sẽ hiển thị đoạn này.
+        // Tôi đã lồng ghép các từ khóa: "Thiết kế web", "Spring Boot", "MongoDB", "NLP".
+        description: "Portfolio của Ngô Quyền - Chuyên phát triển ứng dụng web hiệu năng cao với ReactJS, Java Spring Boot và MongoDB. Đam mê nghiên cứu Xử lý ngôn ngữ tự nhiên (NLP) và AI.",
+
         projects: [
             {
                 id: 1,
-                title: "NewZLearn",
-                desc: "Nền tảng E-learning với React & Node.js.",
-                tech: ["React 19", "MongoDB"],
+                title: "NewZLearn - Hệ thống E-learning Đa nền tảng",
+                // Mô tả này chứng minh bạn làm được dự án thực tế phức tạp
+                desc: "Nền tảng học trực tuyến toàn diện. Frontend xây dựng bằng ReactJS (Vite) tối ưu SEO. Backend sử dụng Java Spring Boot và MongoDB để xử lý dữ liệu lớn.",
+                tech: ["ReactJS", "Spring Boot", "MongoDB", "Tailwind"],
             },
             {
                 id: 2,
-                title: "Vagabond",
-                desc: "App đặt tour du lịch tích hợp bản đồ.",
-                tech: ["NextJS", "Docker"],
+                title: "Vagabond - Ứng dụng Travel Booking",
+                // Nhấn mạnh vào tính năng thanh toán và bản đồ -> Kỹ năng cao cấp
+                desc: "Website đặt tour du lịch tích hợp bản đồ số và cổng thanh toán PayPal. Giao diện hiện đại, trải nghiệm người dùng (UX) mượt mà.",
+                tech: ["React", "PayPal Integration", "Google Maps API"],
+            },
+            {
+                id: 3,
+                title: "NLP Research - Factual Error Correction",
+                // Dự án học thuật -> Chứng minh tư duy logic và khả năng nghiên cứu
+                desc: "Nghiên cứu về chỉnh sửa lỗi sai sự thật trong văn bản sử dụng các mô hình ngôn ngữ lớn (LLMs) và kỹ thuật Prompt Engineering.",
+                tech: ["NLP", "Python", "LLMs"],
             }
         ]
     };
